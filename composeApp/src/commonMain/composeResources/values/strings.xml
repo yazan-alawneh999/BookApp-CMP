@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="app_name">Books</string>
+    <string name="home">Home</string>
+    <string name="empty">Empty</string>
+    <string name="book_library">Book Library</string>
+    <string name="book_name">Book Name</string>
+    <string name="book_author">Book Author</string>
+    <string name="book_summary">Book Summary</string>
+    <string name="book_image">Book Image</string>
+    <string name="book_category">Book Category</string>
+    <string name="add_book">Add Book</string>
+    <string name="book_tags">Book Tags</string>
+    <!-- General -->
+    <string name="error_required">This field is required</string>
+
+    <!-- Email -->
+    <string name="error_email_required">Please enter your email</string>
+    <string name="error_invalid_email">Enter a valid email address</string>
+
+    <!-- Phone -->
+    <string name="error_phone_required">Please enter your phone number</string>
+    <string name="error_invalid_phone">Enter a valid phone number</string>
+
+    <!-- Password -->
+    <string name="error_password_required">Please enter your password</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_password_letter">Password must include at least one letter</string>
+    <string name="error_password_digit">Password must include at least one number</string>
+
+</resources>
