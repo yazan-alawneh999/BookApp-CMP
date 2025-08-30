@@ -39,6 +39,7 @@ fun AddBookScreen(
     state: AddBookState,
     events: (AddBookEvents) -> Unit,
     errors: Flow<UIComponent>,
+//    onPopBackStack: () -> Unit,
 
 
     ) {
@@ -75,7 +76,7 @@ fun AddBookScreen(
         }
     ) {
         DefaultScreenUI(
-            modifier = Modifier.padding(it),
+            modifier = Modifier.padding(top = it.calculateTopPadding()),
             errors = errors,
         ) {
             Column(

@@ -1,15 +1,10 @@
 package com.codingwithyazan.book_app.presentation.ui.home.home_viewmodel
 
-import androidx.compose.runtime.MutableState
-import androidx.compose.runtime.mutableStateOf
 import androidx.lifecycle.viewModelScope
-import com.codingwithyazan.book_app.data.repository.BookRepositoryImpl
 import com.codingwithyazan.book_app.data.usecases.GetAllBooksFavourtSortedUseCase
 import com.codingwithyazan.book_app.data.usecases.GetAllBooksUseCase
 import com.codingwithyazan.book_app.domain.core.BaseViewModel
 import com.codingwithyazan.book_app.domain.core.ProgressBarState
-import com.codingwithyazan.book_app.domain.repository.BookRepository
-import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map

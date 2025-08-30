@@ -1,34 +1,35 @@
 package com.codingwithyazan.book_app
 
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.foundation.Image
-import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.safeContentPadding
-import androidx.compose.material3.Button
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.*
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
 import androidx.navigation.compose.rememberNavController
-import org.jetbrains.compose.resources.painterResource
+import com.codingwithyazan.book_app.domain.busniess.enums.DarkModeOption
+import com.codingwithyazan.book_app.presentation.theme.AppTheme
 import org.jetbrains.compose.ui.tooling.preview.Preview
 
-import bookapp.composeapp.generated.resources.Res
-import bookapp.composeapp.generated.resources.app_name
-import bookapp.composeapp.generated.resources.compose_multiplatform
-import com.codingwithyazan.book_app.presentation.ui.SetNavGraph
-import org.jetbrains.compose.resources.stringResource
+import com.codingwithyazan.book_app.presentation.ui.nav_graph.SetNavGraph
+import com.codingwithyazan.book_app.presentation.ui.nav_graph.SharedViewModel
+import org.koin.compose.viewmodel.koinViewModel
 
 @Composable
 @Preview
 fun App() {
-    MaterialTheme {
-       SetNavGraph(
-           navController = rememberNavController(),
-       )
+    val sharedViewModel = koinViewModel<SharedViewModel>()
+    val darkMode by sharedViewModel.darkModeOption.collectAsState()
+    val isDarkMode =
+        when (darkMode) {
+            DarkModeOption.LIGHT -> false
+            DarkModeOption.DARK -> true
+            DarkModeOption.SYSTEM_DEFAULT -> isSystemInDarkTheme()
+        }
+
+
+    AppTheme(
+        isDarkMode,
+    ) {
+        SetNavGraph(
+            navController = rememberNavController(),
+            sharedViewModel = sharedViewModel,
+        )
     }
 }

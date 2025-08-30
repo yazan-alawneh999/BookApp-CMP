@@ -1,6 +1,6 @@
 package com.codingwithyazan.book_app.domain.core
 
-import com.codingwithyazan.book_app.domain.data.Alert
+import com.codingwithyazan.book_app.domain.model.Alert
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
 

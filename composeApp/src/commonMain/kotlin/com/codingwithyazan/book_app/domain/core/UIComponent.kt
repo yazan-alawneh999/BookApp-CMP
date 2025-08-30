@@ -1,6 +1,6 @@
 package com.codingwithyazan.book_app.domain.core
 
-import com.codingwithyazan.book_app.domain.data.Alert
+import com.codingwithyazan.book_app.domain.model.Alert
 
 
 sealed class UIComponent {

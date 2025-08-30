@@ -42,7 +42,7 @@ fun HomeScreen(
     state: HomeState,
     errors: Flow<UIComponent>,
     events: (HomeEvents) -> Unit,
-    onAddBookClick : () -> Unit,
+    onAddBookClick: () -> Unit,
 ) {
 
     Scaffold(
@@ -63,24 +63,15 @@ fun HomeScreen(
                 }
             )
         },
-        floatingActionButton = {
-            FloatingActionButton(
-                onClick = {
-                    onAddBookClick()
-                },
-                content = {
-                    Icon(Icons.Default.Add, contentDescription = "Add")
-                }
-            )
-        }
-    ) { paddingValues ->
-        if ( state.books.isNullOrEmpty() ) {
+
+        ) { paddingValues ->
+        if (state.books.isNullOrEmpty()) {
             if (state.progressBarState == ProgressBarState.Idle) {
                 EmptyView()
             }
         } else {
             DefaultScreenUI(
-                modifier = Modifier.padding(paddingValues),
+                modifier = Modifier.padding(top = paddingValues.calculateTopPadding()),
                 errors = errors,
                 progressBarState = state.progressBarState
             ) {

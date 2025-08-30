@@ -3,11 +3,9 @@ package com.codingwithyazan.book_app.presentation.ui.add_book.add_book_viewmodel
 import com.codingwithyazan.book_app.data.usecases.AddBookUseCase
 import com.codingwithyazan.book_app.domain.core.BaseViewModel
 import com.codingwithyazan.book_app.domain.core.ProgressBarState
-import com.codingwithyazan.book_app.domain.data.Book
+import com.codingwithyazan.book_app.domain.model.Book
 import com.codingwithyazan.book_app.util.validation.CommonValidators
 import com.codingwithyazan.book_app.util.validation.ValidationResult
-import com.codingwithyazan.book_app.util.validation.Validator
-import org.jetbrains.compose.resources.stringResource
 
 class AddBookViewModel(
     private val addBookUseCase: AddBookUseCase,

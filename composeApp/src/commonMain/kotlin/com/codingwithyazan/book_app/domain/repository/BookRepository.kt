@@ -1,6 +1,6 @@
 package com.codingwithyazan.book_app.domain.repository
 
-import com.codingwithyazan.book_app.domain.data.Book
+import com.codingwithyazan.book_app.domain.model.Book
 import com.codingwithyazan.book_app.domain.database.entities.BookEntity
 import kotlinx.coroutines.flow.Flow
 

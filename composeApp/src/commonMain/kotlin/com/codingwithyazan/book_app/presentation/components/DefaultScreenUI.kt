@@ -1,21 +1,12 @@
 package com.codingwithyazan.book_app.presentation.components
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.MutableState
@@ -24,23 +15,14 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.unit.dp
-import bookapp.composeapp.generated.resources.Res
-import com.codingwithyazan.book_app.domain.constants.CUSTOM_TAG
+import com.codingwithyazan.book_app.domain.busniess.constants.CUSTOM_TAG
 import com.codingwithyazan.book_app.domain.core.ProgressBarState
 import com.codingwithyazan.book_app.domain.core.Queue
 import com.codingwithyazan.book_app.domain.core.UIComponent
 import com.codingwithyazan.book_app.domain.core.ViewSingleAction
 
-import com.codingwithyazan.book_app.presentation.components.CircleButton
-import com.codingwithyazan.book_app.presentation.components.CreateUIComponentDialog
-import com.codingwithyazan.book_app.presentation.components.DEFAULT__BUTTON_SIZE
-import com.codingwithyazan.book_app.presentation.components.DefaultButton
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableSharedFlow
-import org.jetbrains.compose.resources.painterResource
-
 
 
 @Composable

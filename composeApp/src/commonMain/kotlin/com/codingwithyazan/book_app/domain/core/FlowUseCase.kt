@@ -1,10 +1,9 @@
 package com.codingwithyazan.book_app.domain.core
 
-import com.codingwithyazan.book_app.domain.data.Alert
+import com.codingwithyazan.book_app.domain.model.Alert
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.map
-import kotlinx.coroutines.flow.onCompletion
 import kotlinx.coroutines.flow.onStart
 
 abstract class FlowUseCase<Params, Result> {
